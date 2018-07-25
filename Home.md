@@ -12,6 +12,8 @@ Android Maiden
 * **Miguel Pedrozo** - [miguelpedrozo](https://github.com/miguelpedrozo)
 * **Roger Ramirez** - [roger8849](https://github.com/roger8849)
 
+[Meet Our Team](https://github.com/CMovilMSC201830/DonLimpio/wiki/Meet-Our-Team)
+
 ## Project Ideas
 
 * **Mobile App for cleaning services**
