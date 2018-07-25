@@ -19,9 +19,9 @@ Android Maiden
 * **Mobile App for social crime sharing experiences**
 
 ## Selected Idea
-* **Name:** Mobile App for cleaning services
-* **App Name:** Don Limpio
-* **Description:**
+- **Name:** Mobile App for cleaning services
+- **App Name:** Don Limpio
+- **Description:** <br />
 
 ### Initial project Use Case Diagram
 ### Initial project Class Diagram
