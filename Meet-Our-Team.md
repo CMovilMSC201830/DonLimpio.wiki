@@ -23,6 +23,19 @@
   </tr>
   <tr>
     <td>Henry Salazar</td>
-    <td>   </td> 
+    <td><p> I'm a 10th semester Systems Engineering student. My main interests are the software development, Software architecture, web development and computer networks.</p>
+
+<b>Programming languages</b>
+<ul>
+</ul>
+<li>C++</li>
+<li>Javascript, HTML, CSS, SCSS</li>
+<li>Twig and Blade for render HTML</li>
+<li>Java</li>
+<li>Python</li>
+<li>PHP (Laravel, Symfony & pure php)</li>
+<li>C</li>
+<li>SQL, MYSQL</li>
+  </td> 
   </tr>
 </table>
