@@ -31,7 +31,7 @@
 <li>C++</li>
 <li>Javascript, HTML, CSS, SCSS</li>
 <li>Twig and Blade for render HTML</li>
-<li>Java</li>
+<li>Java (Spring framework, J2EE)</li>
 <li>Python</li>
 <li>PHP (Laravel, Symfony & pure php)</li>
 <li>C</li>
