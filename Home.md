@@ -30,4 +30,6 @@ The purpose of this app is to allow users place tags in a map where crimes such 
 - **Description:** The purpose of this app is for users to offer and request a variety of on-demand cleaning services related but not limited to washing, vacuuming, sweeping and dusting-off of offices, houses and vehicles and to qualify the quality of the service and the provider. Later on, the app is going to support a longer list of services including plumbing, repairing and construction.
 
 ### Initial project Use Case Diagram
+
+![](https://github.com/CMovilMSC201830/DonLimpio/blob/master/images/Don%20Limpio%20Use%20Case%20Model.png)
 ### Initial project Class Diagram
