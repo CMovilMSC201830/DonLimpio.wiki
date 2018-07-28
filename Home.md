@@ -33,3 +33,5 @@ The purpose of this app is to allow users place tags in a map where crimes such 
 
 ![](https://github.com/CMovilMSC201830/DonLimpio/blob/master/images/Don%20Limpio%20Use%20Case%20Model.png)
 ### Initial project Class Diagram
+
+![](https://github.com/CMovilMSC201830/DonLimpio/blob/master/images/DiagramaClasesDonLimpio.png)
