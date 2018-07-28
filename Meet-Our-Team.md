@@ -9,7 +9,7 @@
   <tr>
     <td>Miguel Pedrozo</td>
     <td>  
-        <p>Professional in Systems Engineering from Universidad Autonoma del Caribe - Barranquilla. Currently student of the Master in Engineering and Computing Systems. I work at <a href="http://www.inew-cs.com">i-New Unified Mobile Solutions</a> as Development Team Leader. My interests are Cloud Computing and Distributed Systems.</p>
+        <p>Professional in <b>Systems Engineering from Universidad Autonoma del Caribe in Barranquilla</b> and student of the <b>Master in Engineering and Computing Systems at Xaverian Pontifical University</b>. Currently i work at <a href="http://www.inew-cs.com">i-New Unified Mobile Solutions</a> as Development Team Leader. My interests are Cloud Computing and Distributed Systems.</p>
     </td> 
   </tr>
   <tr>
