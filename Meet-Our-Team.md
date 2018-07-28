@@ -8,7 +8,9 @@
   </tr>
   <tr>
     <td>Miguel Pedrozo</td>
-    <td>  </td> 
+    <td>  
+        Professional in Systems Engineer from Universidad Autonoma del Caribe - Barranquilla. Currently student of the Master in Engineering and Computing Systems. I work at I-new Unified Mobile Solutions (www.i-new.com) as Development Team Leader. My interests are Cloud Computing and Distributed Systems.
+    </td> 
   </tr>
   <tr>
     <td>Carlos Quimbay</td>
