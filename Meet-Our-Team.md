@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td>Roger Ramirez</td>
-    <td>Software engineer former Technical Director in <a href="www.globant.com">Globant - Colombia </a> . Right now I'm a Principal technical consultant in SAP Latin America and Caribbean working mainly in the Artificial intelligence area in <a href="https://www.sap.com/products/leonardo.html" target="blank">SAP Leonardo</a> and <a href="https://cx.sap.com/en/" target="blank">SAP Customer Experience</a>. <br />
+    <td>Software engineer former Technical Director in <a href="www.globant.com" target="blank">Globant - Colombia </a> . Right now I'm a Principal technical consultant in SAP Latin America and Caribbean working mainly in the Artificial intelligence area in <a href="https://www.sap.com/products/leonardo.html" target="blank">SAP Leonardo</a> and <a href="https://cx.sap.com/en/" target="blank">SAP Customer Experience</a>. <br />
 I'm about to finish my Master degree in software Engineering with dissertation progress in 90%. My dissertation mainly analyses ways to cluster people in social networks analyzing the content of their posts using Natural language processing tools.
 </td> 
   </tr>
