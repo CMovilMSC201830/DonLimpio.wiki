@@ -9,7 +9,7 @@
   <tr>
     <td>Miguel Pedrozo</td>
     <td>  
-        <p>Professional in <b>Systems Engineering from Universidad Autonoma del Caribe in Barranquilla</b> and student of the <b>Master in Engineering and Computing Systems at Xaverian Pontifical University</b>. Currently i work at <a href="http://www.inew-cs.com" target="blank">i-New Unified Mobile Solutions</a> as Development Team Leader. My interests are Cloud Computing and Distributed Systems.</p>
+        <p>Professional in <b>Systems Engineering from Universidad Autonoma del Caribe in Barranquilla</b> and student of the <b>Master in Engineering and Computing Systems at Xaverian Pontifical University</b>. Currently i work at <a href="http://www.inew-cs.com" target="_blank">i-New Unified Mobile Solutions</a> as Development Team Leader. My interests are Cloud Computing and Distributed Systems.</p>
     </td> 
   </tr>
   <tr>
@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td>Roger Ramirez</td>
-    <td>Software engineer former Technical Director in <a href="https://www.globant.com" target="blank">Globant - Colombia </a> . Right now I'm a Principal technical consultant in SAP Latin America and Caribbean working mainly in the Artificial intelligence area in <a href="https://www.sap.com/products/leonardo.html" target="blank">SAP Leonardo</a> and <a href="https://cx.sap.com/en/" target="blank">SAP Customer Experience</a>. <br />
+    <td>Software engineer former Technical Director in <a href="https://www.globant.com" target="_blank">Globant - Colombia </a> . Right now I'm a Principal technical consultant in SAP Latin America and Caribbean working mainly in the Artificial intelligence area in <a href="https://www.sap.com/products/leonardo.html" target="_blank">SAP Leonardo</a> and <a href="https://cx.sap.com/en/" target="_blank">SAP Customer Experience</a>. <br />
 I'm about to finish my Master degree in software Engineering with dissertation progress in 90%. My dissertation mainly analyses ways to cluster people in social networks analyzing the content of their posts using Natural language processing tools.
 </td> 
   </tr>
