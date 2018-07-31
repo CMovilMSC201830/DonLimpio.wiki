@@ -18,16 +18,18 @@ Android Maiden
 ## Project Ideas
 
 * **Mobile App for cleaning services**<br>
-The purpose of this app is for users to offer and request a variety of on-demand cleaning services related but not limited to washing, vacuuming, sweeping and dusting-off of offices, houses and vehicles and to qualify the quality of the service and the provider.
-* **Mobile App for classified publication**<br>
+This application has the objective to connect users to offer and demands cleaning services such as washing, vacuuming, sweeping and others. The professional must go to the client's location to provide the service.
+This application first focuses on cleaning services but the idea is to extend it to different kinds of home-delivery services like plumbing, painting, and others.
+* **Mobile App for classifieds publication**<br>
 The purpose of this app is that users can publish, offer and sell their own products by showing an image and a brief description of the product offered and show the Geo-location of the ad.
 * **Mobile App for social crime sharing experiences**<br>
-The purpose of this app is to allow users place tags in a map where crimes such as assaults or robberies are being perpetrated and generate heat maps in accordance to the number of reports made by the users.
+This application allows the users to report dangerous areas in the city they live on, to help other people to be aware of crimes such as robberies so they can avoid them. The idea is to also provide a heat map of the city so graphically the users can follow up and be safe around it.
 
 ## Selected Idea
 - **Name:** Mobile App for cleaning services
 - **App Name:** Don Limpio
-- **Description:** The purpose of this app is for users to offer and request a variety of on-demand cleaning services related but not limited to washing, vacuuming, sweeping and dusting-off of offices, houses and vehicles and to qualify the quality of the service and the provider. Later on, the app is going to support a longer list of services including plumbing, repairing and construction.
+- **Description:** This application has the objective to connect users that offer and demands cleaning services such as washing, vacuuming, sweeping and others. The professional must go to the client's location to provide the service.
+This application first focuses on cleaning services but the idea is to extend it to different kinds of home-delivery services like plumbing, painting, and others.
 
 ### Initial project Use Case Diagram
 
