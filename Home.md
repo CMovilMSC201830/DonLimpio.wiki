@@ -18,8 +18,8 @@ Android Maiden
 ## Project Ideas
 
 * **Mobile App for cleaning services**<br>
-This application has the objective to connect users to offer and demands cleaning services such as washing, vacuuming, sweeping and others. The professional must go to the client's location to provide the service.
-This application first focuses on cleaning services but the idea is to extend it to different kinds of home-delivery services like plumbing, painting, and others.
+This application has the objective to connect users that offer and demand cleaning services such as washing, vacuuming, sweeping and others. The professional must go to the client's location to provide the service.
+This application first focuses on cleaning services but the idea is to extend it to different kinds of professional home-delivery services like plumbing, painting, and others.
 * **Mobile App for classifieds publication**<br>
 The purpose of this app is that users can publish, offer and sell their own products by showing an image and a brief description of the product offered and show the Geo-location of the ad.
 * **Mobile App for social crime sharing experiences**<br>
